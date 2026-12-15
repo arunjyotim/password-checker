@@ -1,52 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8">  
   <title>Password Checker</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="container">
     <h1>Password Checker</h1>
-    <p class="description">Evaluate password strength and generate secure alternatives locally.</p>
+    <p class="description">Evaluate password strength and generate secure alternatives locally.</p>  
     <div class="card">
       <label for="password-input">Enter password</label>
       <div class="input-row">
         <input type="password" id="password-input" placeholder="Type or generate password">
         <button type="button" id="toggle-visibility">Show</button>
       </div>
-      <div class="strength-meter">
+      <div class="strength-meter">  
         <div id="meter-fill" class="meter-fill"></div>
       </div>
       <div class="status-row">
         <span id="strength-label">Strength: Empty</span>
         <span id="entropy-label">0 bits</span>
       </div>
-      <div class="criteria-list">
+      <div class="criteria-list">  
         <div id="crit-length" class="criterion">At least 12 characters</div>
         <div id="crit-upper" class="criterion">Uppercase letter</div>
         <div id="crit-lower" class="criterion">Lowercase letter</div>
         <div id="crit-number" class="criterion">Number</div>
         <div id="crit-symbol" class="criterion">Symbol</div>
       </div>
-    </div>
+    </div>  
     <div class="card">
       <h2>Generator</h2>
       <div class="controls">
         <div class="control-group">
           <label for="length-slider">Length: <span id="length-val">16</span></label>
           <input type="range" id="length-slider" min="8" max="64" value="16">
-        </div>
+        </div>  
         <div class="checkboxes">
           <label><input type="checkbox" id="gen-upper" checked> Uppercase</label>
           <label><input type="checkbox" id="gen-lower" checked> Lowercase</label>
           <label><input type="checkbox" id="gen-number" checked> Numbers</label>
           <label><input type="checkbox" id="gen-symbol" checked> Symbols</label>
         </div>
-      </div>
+      </div>  
       <button type="button" id="generate-btn" class="primary-btn">Generate Password</button>
     </div>
   </main>
   <script src="script.js"></script>
 </body>
 </html>
+
+
